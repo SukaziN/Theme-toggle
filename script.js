@@ -1,7 +1,6 @@
 let toggleTheme = document.getElementsByTagName("body");
 let lightTheme = true;
 
-function message() {
+window.onclick = function message() {
   console.log(lightTheme.valueOf(lightTheme));
-}
-window.onclick = message;
+};
